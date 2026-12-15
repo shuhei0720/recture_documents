@@ -26,7 +26,7 @@
 
 # コードの美しさ
 
-<p align="center"><img src="images/02_beauty.svg" width="280" alt="コードの美しさ"></p>
+<p align="center"><img src="images/02_beauty.svg" width="400" alt="コードの美しさ"></p>
 
 コードの美しさとは、その名の通りコードの見た目の美しさである。
 
