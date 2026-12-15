@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="コメントは正確で簡潔に"><rect width="320" height="200" rx="24" fill="#F7F3EA"/><clipPath id="bg"><rect width="320" height="200" rx="24"/></clipPath><g clip-path="url(#bg)">
+<circle cx="250" cy="70" r="55" fill="#2A9D8F" opacity=".12"/>
+<path d="M20 170H300" stroke="#2B3A55" stroke-width="3" stroke-linecap="round" opacity=".25"/>
+<rect x="86" y="80" width="7" height="90" rx="2" fill="#2B3A55"/>
+<g transform="rotate(-5 91 82)">
+<rect x="34" y="44" width="112" height="70" rx="6" fill="#fff" stroke="#2B3A55" stroke-width="3"/>
+<g stroke="#2B3A55" stroke-width="3.5" stroke-linecap="round" opacity=".35">
+<path d="M46 58h88M46 69h76M46 80h88M46 91h60M46 102h80"/>
+</g>
+</g>
+<circle cx="146" cy="44" r="12" fill="#E76F51" stroke="#2B3A55" stroke-width="2.5"/>
+<path d="M141 39l10 10m0-10-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<rect x="228" y="84" width="7" height="86" rx="2" fill="#2B3A55"/>
+<path d="M190 62H262L282 82L262 102H190Z" fill="#2A9D8F" stroke="#2B3A55" stroke-width="3" stroke-linejoin="round"/>
+<rect x="204" y="78" width="42" height="8" rx="4" fill="#fff"/>
+<circle cx="288" cy="56" r="12" fill="#E9C46A" stroke="#2B3A55" stroke-width="2.5"/>
+<path d="M282 56l4 4 8-9" fill="none" stroke="#2B3A55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176 170l4-10 4 10M262 170l3-8 3 8M48 170l3-9 4 9" fill="none" stroke="#2A9D8F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

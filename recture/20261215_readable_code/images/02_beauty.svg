@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="コードの美しさ"><rect width="320" height="200" rx="24" fill="#F7F3EA"/><clipPath id="bg"><rect width="320" height="200" rx="24"/></clipPath><g clip-path="url(#bg)">
+<defs><clipPath id="c"><rect x="28" y="40" width="110" height="120" rx="12"/></clipPath></defs>
+<circle cx="40" cy="30" r="36" fill="#E76F51" opacity=".12"/>
+<rect x="28" y="40" width="110" height="120" rx="12" fill="#fff" stroke="#2B3A55" stroke-width="3"/>
+<g clip-path="url(#c)">
+<rect x="40" y="58" width="60" height="7" rx="3.5" fill="#E76F51" transform="rotate(-8 70 61)"/>
+<rect x="58" y="76" width="70" height="7" rx="3.5" fill="#2B3A55" opacity=".6" transform="rotate(7 93 79)"/>
+<rect x="38" y="94" width="40" height="7" rx="3.5" fill="#2A9D8F" transform="rotate(-15 58 97)"/>
+<rect x="70" y="104" width="55" height="7" rx="3.5" fill="#E76F51" opacity=".8" transform="rotate(11 97 107)"/>
+<rect x="44" y="124" width="80" height="7" rx="3.5" fill="#2B3A55" opacity=".6" transform="rotate(-5 84 127)"/>
+<rect x="52" y="141" width="34" height="7" rx="3.5" fill="#2A9D8F" transform="rotate(14 69 144)"/>
+</g>
+<circle cx="160" cy="100" r="17" fill="#E9C46A"/>
+<path d="M151 100h16m-6-7 7 7-7 7" fill="none" stroke="#2B3A55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="182" y="40" width="110" height="120" rx="12" fill="#fff" stroke="#2B3A55" stroke-width="3"/>
+<rect x="196" y="58" width="70" height="7" rx="3.5" fill="#2A9D8F"/>
+<rect x="196" y="74" width="50" height="7" rx="3.5" fill="#2B3A55" opacity=".6"/>
+<rect x="196" y="90" width="80" height="7" rx="3.5" fill="#E76F51"/>
+<rect x="196" y="106" width="50" height="7" rx="3.5" fill="#2B3A55" opacity=".6"/>
+<rect x="196" y="122" width="70" height="7" rx="3.5" fill="#2A9D8F"/>
+<rect x="196" y="138" width="40" height="7" rx="3.5" fill="#2B3A55" opacity=".6"/>
+<path d="M292 30 Q292 40 302 40 Q292 40 292 50 Q292 40 282 40 Q292 40 292 30Z" fill="#E9C46A"/><path d="M272 166 Q272 172 278 172 Q272 172 272 178 Q272 172 266 172 Q272 172 272 166Z" fill="#E9C46A"/>
+</g></svg>

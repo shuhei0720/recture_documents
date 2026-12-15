@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="一度に1つのことを"><rect width="320" height="200" rx="24" fill="#F7F3EA"/><clipPath id="bg"><rect width="320" height="200" rx="24"/></clipPath><g clip-path="url(#bg)">
+<circle cx="95" cy="100" r="72" fill="#E9C46A" opacity=".3"/>
+<path d="M150 100H290" stroke="#2B3A55" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" opacity=".4"/>
+<rect x="245" y="72" width="44" height="56" rx="10" fill="#fff" stroke="#2B3A55" stroke-width="3" opacity=".4"/>
+<rect x="175" y="64" width="56" height="72" rx="12" fill="#fff" stroke="#2B3A55" stroke-width="3" opacity=".6"/>
+<rect x="186" y="78" width="16" height="16" rx="4" fill="none" stroke="#2B3A55" stroke-width="2.5" opacity=".6"/>
+<rect x="186" y="104" width="34" height="6" rx="3" fill="#2B3A55" opacity=".3"/>
+<rect x="186" y="116" width="24" height="6" rx="3" fill="#2B3A55" opacity=".3"/>
+<rect x="255" y="84" width="12" height="12" rx="3" fill="none" stroke="#2B3A55" stroke-width="2.5" opacity=".4"/>
+<rect x="40" y="48" width="110" height="104" rx="16" fill="#fff" stroke="#2B3A55" stroke-width="3"/>
+<rect x="56" y="66" width="30" height="30" rx="7" fill="#2A9D8F" stroke="#2B3A55" stroke-width="3"/>
+<path d="M63 81l6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="96" y="72" width="40" height="7" rx="3.5" fill="#2B3A55" opacity=".7"/>
+<rect x="96" y="85" width="26" height="7" rx="3.5" fill="#2B3A55" opacity=".35"/>
+<rect x="56" y="112" width="78" height="7" rx="3.5" fill="#E76F51"/>
+<rect x="56" y="127" width="54" height="7" rx="3.5" fill="#2B3A55" opacity=".35"/>
+<path d="M150 37 Q150 46 159 46 Q150 46 150 55 Q150 46 141 46 Q150 46 150 37Z" fill="#E9C46A"/>
+</g></svg>

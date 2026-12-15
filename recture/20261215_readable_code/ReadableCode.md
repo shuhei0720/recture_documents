@@ -12,6 +12,8 @@
 
 # 理解しやすいコードとは
 
+<p align="center"><img src="images/01_understandable.svg" width="280" alt="理解しやすいコードとは"></p>
+
 本題に入る前に先に理解しやすいコードとは何か定義しておく。
 
 理解しやすいコードとは**ほかの人が最短時間で理解できる**ように書かれたコードである。
@@ -23,6 +25,8 @@
 ---
 
 # コードの美しさ
+
+<p align="center"><img src="images/02_beauty.svg" width="280" alt="コードの美しさ"></p>
 
 コードの美しさとは、その名の通りコードの見た目の美しさである。
 
@@ -158,6 +162,8 @@ check_existing_string(test_string2, existing_strings)
 
 # コメントすべきことを知る
 
+<p align="center"><img src="images/03_what_to_comment.svg" width="280" alt="コメントすべきことを知る"></p>
+
 ## コメントするべきでは「ない」こと
 
 - コードからすぐわかることをコメントに書かない
@@ -217,6 +223,8 @@ MAX_ITEMS = 10
 
 # コメントは正確で簡潔に
 
+<p align="center"><img src="images/04_precise_comment.svg" width="280" alt="コメントは正確で簡潔に"></p>
+
 ## 代名詞を避ける
 
 「データをキャッシュに入れる、ただし、先にそのサイズをチェックする」
@@ -256,6 +264,8 @@ def strip_chars(src, chars):
 このようにコメントを簡潔にする。
 
 # 巨大な式を分割する
+
+<p align="center"><img src="images/05_split_expression.svg" width="280" alt="巨大な式を分割する"></p>
 
 ## 説明変数を導入する
 
@@ -298,6 +308,8 @@ def calculate_area_and_perimeter(length, width):
 ```
 
 # 一度に1つのことを
+
+<p align="center"><img src="images/06_one_thing.svg" width="280" alt="一度に1つのことを"></p>
 
 一つの関数で一つのことを処理するようにして、コードの再利用性を高めたりメンテナンスをしやすくしたりする効果がある。
 一度に1つのことをすることは関数だけでなく、例えば条件分岐のブロックのレベルでもやるべきことである。
@@ -351,6 +363,8 @@ def vote_changed(old_vote, new_vote):
 
 # コードに思いを込める
 
+<p align="center"><img src="images/07_intent.svg" width="280" alt="コードに思いを込める"></p>
+
 自分よりも知識が少ない人が理解できるような「簡単な言葉」で説明する必要がある。
 ポイントは下記の三点。
 
@@ -365,6 +379,8 @@ def vote_changed(old_vote, new_vote):
 問題を声に出して説明するだけで解決策が見つかることがある。
 
 # 短いコードを書く
+
+<p align="center"><img src="images/08_short_code.svg" width="280" alt="短いコードを書く"></p>
 
 コードはなるべく書かないほうが、保守の手間も少なくて済むし、コードが増えすぎたプロジェクトはその後の開発も難しくなる。
 コードをなるべく書かないようにするポイントは以下の三点。
