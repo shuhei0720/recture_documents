@@ -12,7 +12,7 @@
 
 # 理解しやすいコードとは
 
-<p align="center"><img src="images/01_understandable.svg" width="280" alt="理解しやすいコードとは"></p>
+<p align="center"><img src="images/01_understandable.svg" width="400" alt="理解しやすいコードとは"></p>
 
 本題に入る前に先に理解しやすいコードとは何か定義しておく。
 
@@ -37,7 +37,9 @@
 
 ## 一貫性のある簡潔な改行位置を守る
 
-```悪い例
+❌ **悪い例**
+
+```python
 user1 = create_user("Taro", 20,
     "taro@example.com")  # 途中で改行している
 user2 = create_user(
@@ -49,7 +51,9 @@ user3 = create_user("Jiro",
                     "jiro@example.com")  # 開き括弧に揃えている
 ```
 
-```良い例
+✅ **良い例**
+
+```python
 user1 = create_user(
     "Taro",
     20,
@@ -69,7 +73,9 @@ user3 = create_user(
 
 ## メソッドを使用できるところは使用して、コードを整列させる
 
-```悪い例
+❌ **悪い例**
+
+```python
 number_array = [1, 2, 3, 4, 5]
 
 def add_value_for_array(array, num):
@@ -85,7 +91,9 @@ def add_value_for_array(array, num):
 print(add_value_for_array(number_array, 5))
 ```
 
-```良い例
+✅ **良い例**
+
+```python
 number_array = [1, 2, 3, 4, 5]
 
 def add_value_for_array(array, num):
@@ -101,14 +109,18 @@ print(add_value_for_array(number_array, 5))
 
 オブジェクトなどで縦の線を揃えるように意識して並べる。
 
-```悪い例
+❌ **悪い例**
+
+```python
 array = [
     [1,2,3],[4,5,6],
     [7,8,9],[10,11,12],[13,14,15]
 ]
 ```
 
-```良い例
+✅ **良い例**
+
+```python
 array = [
     [1,2,3],
     [4,5,6],
@@ -124,7 +136,9 @@ array = [
 
 ## 宣言をブロックにまとめる・コードを「段落」に分割する
 
-```悪い例
+❌ **悪い例**
+
+```python
 test_string1 = "apple"
 test_string2 = "grape"
 existing_strings = ["apple", "banana", "orange"]
@@ -139,7 +153,9 @@ check_existing_string(test_string2, existing_strings)
 
 上記は動作はするものの、改行や段落分けがされておらず、実行のためのコードが関数の上にあるなど、わかりにくい順番で置かれている。
 
-```良い例
+✅ **良い例**
+
+```python
 def check_existing_string(target_string, existing_strings):
     # リストの要素に存在する文字列かどうかを調べる
     if target_string in existing_strings:
@@ -170,7 +186,9 @@ check_existing_string(test_string2, existing_strings)
 - 関数の名前と引数をそのまま文章形式で書くような「コメントのためのコメント」のようなことをしない
 - わかりにくい関数名を補助するようなコメントの場合は、まず関数名を変更する
 
-```悪い例
+❌ **悪い例**
+
+```python
 # 2つの数字を足し合わせる関数
 def numfunc(num_a, num_b):
     # ここで2つの数字を足し合わせる
@@ -178,7 +196,9 @@ def numfunc(num_a, num_b):
 ```
 関数名が適当すぎるし、不要なコメントがついている。
 
-```良い例
+✅ **良い例**
+
+```python
 def add_two_numbers(num_a, num_b):
     return num_a + num_b
 ```
@@ -199,7 +219,7 @@ def add_two_numbers(num_a, num_b):
 
 他にも、定数を定めたときになぜその値にしたのか？などは書いた人にしかわからないので、考えを記載しておく。
 
-```
+```python
 # 10個が購入上限のため
 MAX_ITEMS = 10
 ```
@@ -233,14 +253,18 @@ MAX_ITEMS = 10
 
 ## 入出力のコメントに実例を使う
 
-```悪い例
+❌ **悪い例**
+
+```python
 # "src"の先頭や末尾にある"chars"を除去する
 def strip_chars(src, chars):
     ...
 ```
 srcの末尾に複数のcharsがあったらどうなるのか？などさまざまなケースに答えるコメントになっていない。
 
-```良い例
+✅ **良い例**
+
+```python
 # 実例：strip_chars("abba/a/ba", "ab") は "/a/" を返す
 def strip_chars(src, chars):
     ...
@@ -250,14 +274,18 @@ def strip_chars(src, chars):
 
 ## 情報密度の高い言葉を使う
 
-```悪い例
+❌ **悪い例**
+
+```python
 # 所在地から余分な空白を除去する。それから「Avenue」を「Ave.」にするなどの成形を施す。
 # こうすれば、表記がわずかに違う所在地でも同じものであると判別できる。
 ```
 
 コメントが長すぎる。やっていることは正規化（比較や分析を容易にするために、データの単位やスケールを共通の基準に整えること）だ。だから下記のように書く。
 
-```良い例
+✅ **良い例**
+
+```python
 # 所在地を正規化する（例："Avenue" -> "Ave."）
 ```
 
@@ -271,14 +299,18 @@ def strip_chars(src, chars):
 
 下記のようなコードがある。文からaを取り出して表示しようとしている。
 
-```悪い例
+❌ **悪い例**
+
+```python
 text = "Hello! My name is Taro."
 print(list(text[19:])[0])  # 「a」が表示される
 ```
 
 その式でやっていることを変数名として（説明変数）代入するだけで、何をしているのかわかりやすくなる。
 
-```良い例
+✅ **良い例**
+
+```python
 text = "Hello! My name is Taro."
 pick_out_a = list(text[19:])[0]
 print(pick_out_a)
@@ -288,7 +320,9 @@ print(pick_out_a)
 
 関数内で同じ式が出てくることがある。
 
-```悪い例
+❌ **悪い例**
+
+```python
 def calculate_area_and_perimeter(length, width):
     total = length * width + 2 * (length + width) + 10 * (length * width) - (width + length)
     return total
@@ -297,7 +331,9 @@ def calculate_area_and_perimeter(length, width):
 このような場合は要約変数で関数の上部に抽出して使用する。
 行数は増えるが、コンパクトで読みやすいコードになる。
 
-```良い例
+✅ **良い例**
+
+```python
 def calculate_area_and_perimeter(length, width):
     area = length * width
     perimeter = 2 * (length + width)
@@ -318,7 +354,9 @@ def calculate_area_and_perimeter(length, width):
 
 例えば、あるスコアに対してupボタンを押したら+１されて、downボタンを押したら-１されるような実装をする。
 
-```悪い例
+❌ **悪い例**
+
+```python
 def vote_changed(old_vote, new_vote):
     score = get_score()
 
@@ -339,7 +377,9 @@ vote_changed(old_vote, new_vote)
 2.scoreを更新する
 そのため、下記のコードに改良することができる。
 
-```良い例
+✅ **良い例**
+
+```python
 # old_voteとnew_voteを数値に変換する
 def vote_value(vote):
     if vote == "Up":
