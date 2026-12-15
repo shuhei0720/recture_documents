@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="全部入ってる冷蔵庫：卵どこ？ ちゃんと入ってるよ。どこかに">
+<rect x="1.5" y="1.5" width="397" height="257" rx="18" fill="#fff" stroke="#ccc" stroke-width="2"/>
+<g stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 222H397V240Q397 257 380 257H20Q3 257 3 240Z" fill="#EFEFEF" stroke="none"/>
+<path d="M3 222H397" stroke-width="2"/>
+<!-- 冷蔵庫 -->
+<rect x="150" y="62" width="104" height="164" rx="8" fill="#F2F2F2"/>
+<rect x="158" y="70" width="88" height="150" rx="4" fill="#EAF6FF" stroke-width="2"/>
+<path d="M158 110H246M158 150H246M158 186H246" stroke-width="2"/>
+<path d="M254 64L282 70V232L254 226Z" fill="#F2F2F2"/>
+<path d="M258 110L278 113M258 160L278 163" stroke-width="2"/>
+<rect x="261" y="94" width="6" height="16" rx="2" fill="#fff" stroke-width="1.5"/><rect x="269" y="90" width="6" height="21" rx="2" fill="#E9A23B" stroke-width="1.5"/>
+<!-- 上の段 -->
+<rect x="162" y="80" width="34" height="26" rx="3" fill="#E9A23B" transform="rotate(-12 179 93)"/>
+<path d="M168 92l20-4M169 99l14-3" stroke-width="2" transform="rotate(-12 179 93)"/>
+<path d="M234 76L254 64L252 88Z" fill="#BBB" stroke-width="2.5"/>
+<ellipse cx="214" cy="76" rx="22" ry="8" fill="#BBB" stroke-width="2.5"/>
+<circle cx="199" cy="75" r="1.8" fill="#222" stroke="none"/>
+<rect x="194" y="92" width="48" height="14" rx="7" fill="#fff" transform="rotate(6 218 99)"/>
+<rect x="238" y="96" width="7" height="9" rx="2" fill="#E9A23B" stroke-width="2" transform="rotate(6 218 99)"/>
+<!-- 中の段 -->
+<path d="M162 136q-4-10 4-14q0-8 9-8q6-6 13 0q9 0 9 9q6 5 2 13q2 9-8 11q-5 6-13 3q-9 3-13-4q-7-2-3-10Z" fill="#A7C957"/>
+<path d="M172 124q6 8 4 22M184 122q-2 10 4 20" fill="none" stroke-width="2"/>
+<rect x="200" y="116" width="22" height="26" fill="#fff" transform="rotate(170 211 132)"/>
+<path d="M200 142L222 142L211 151Z" fill="#fff" stroke-width="2.5" transform="rotate(170 211 132)"/>
+<path d="M204 124h14" stroke-width="2" transform="rotate(170 211 132)"/>
+<rect x="228" y="118" width="18" height="26" rx="5" fill="#F4C7B8"/>
+<rect x="227" y="114" width="20" height="7" rx="2" fill="#222" stroke-width="2"/>
+<!-- 下の段：靴下（なぜ） -->
+<rect x="162" y="160" width="32" height="10" rx="2" fill="#fff" transform="rotate(8 178 165)"/>
+<rect x="164" y="170" width="34" height="11" rx="2" fill="#E9A23B" transform="rotate(-6 181 175)"/>
+<path d="M214 150V168Q214 176 222 176H232Q236 176 236 170Q236 166 230 166H224V150Z" fill="#ccc" stroke-width="2.5"/>
+<path d="M214 156H224M214 161H224" stroke-width="2"/>
+<!-- 野菜室：あふれている -->
+<rect x="160" y="196" width="40" height="18" rx="6" fill="#fff" transform="rotate(-8 180 205)"/>
+<circle cx="214" cy="204" r="11" fill="#E76F51"/><path d="M214 193v-4" stroke-width="2"/>
+<rect x="224" y="190" width="16" height="26" rx="3" fill="#ccc" transform="rotate(20 232 203)"/>
+<!-- 棚をまたいで突き刺さるフランスパン -->
+<rect x="196" y="100" width="58" height="12" rx="6" fill="#F3D9A4" transform="rotate(-38 225 106)"/>
+<path d="M210 110l4-6M220 103l4-6M230 96l4-6" stroke-width="2" transform="rotate(0)"/>
+<!-- 左からはみ出す袋 -->
+<path d="M150 136L138 128L134 146L150 150Z" fill="#fff" stroke-width="2.5"/>
+<!-- 傾いたタッパーの塔 -->
+<g transform="rotate(-10 200 172)">
+<rect x="190" y="154" width="22" height="10" rx="2" fill="#fff"/>
+<rect x="188" y="164" width="26" height="10" rx="2" fill="#ccc"/>
+<rect x="190" y="174" width="22" height="10" rx="2" fill="#fff"/>
+</g>
+<!-- 落ちてくるもの -->
+<g transform="rotate(-35 262 186)">
+<path d="M254 184L276 184L265 204Z" fill="#E9A23B" stroke-width="2.5"/>
+<path d="M260 184l-3-7M265 184v-8M270 184l3-7" stroke="#6A994E" stroke-width="2.5"/>
+</g>
+<rect x="236" y="208" width="14" height="18" rx="3" fill="#fff" transform="rotate(30 243 217)"/>
+<path d="M242 196q-4 4 0 8M290 196q4 4 0 8" fill="none" stroke-width="2" opacity=".5"/>
+<!-- 床に落ちたもの -->
+<circle cx="300" cy="230" r="9" fill="#E76F51"/><path d="M300 221v-4" stroke-width="2"/>
+<path d="M314 224h10M316 232h8" stroke-width="2" opacity=".5"/>
+<rect x="116" y="222" width="22" height="12" rx="5" fill="#ccc" transform="rotate(-10 127 228)"/>
+<!-- 卵（冷蔵庫の上にある） -->
+<ellipse cx="236" cy="54" rx="6" ry="8" fill="#fff" stroke-width="2.5"/>
+<path d="M226 42l-3-4M246 42l3-4M236 40v-5" stroke="#E9A23B" stroke-width="2"/>
+<!-- 料理する人（困惑） -->
+<ellipse cx="58" cy="229" rx="10" ry="5" fill="#222"/><ellipse cx="86" cy="229" rx="10" ry="5" fill="#222"/>
+<rect x="53" y="196" width="10" height="30" fill="#fff"/><rect x="81" y="196" width="10" height="30" fill="#fff"/>
+<path d="M50 176H94L96 202H76L72 190L68 202H48Z" fill="#ccc"/>
+<path d="M52 182Q50 150 72 146Q94 150 92 182Z" fill="#fff"/>
+<path d="M60 158H84V194Q72 200 60 194Z" fill="#E9A23B" stroke-width="2.5"/>
+<path d="M56 156L50 184" stroke-width="9"/><path d="M56 156L50 184" stroke="#fff" stroke-width="4"/>
+<circle cx="49" cy="187" r="5" fill="#fff"/>
+<path d="M88 156L110 142" stroke-width="9"/><path d="M88 156L110 142" stroke="#fff" stroke-width="4"/>
+<path d="M112 140L124 132" stroke-width="5"/>
+<ellipse cx="139" cy="124" rx="16" ry="7" fill="#444" transform="rotate(-20 139 124)"/>
+<circle cx="111" cy="141" r="6" fill="#fff"/>
+<circle cx="72" cy="118" r="24" fill="#fff"/>
+<path d="M48 116Q50 90 72 92Q96 90 96 116Q88 104 80 108Q72 100 64 108Q56 102 48 116Z" fill="#222"/>
+<circle cx="65" cy="123" r="3" fill="#222" stroke="none"/><circle cx="81" cy="123" r="3" fill="#222" stroke="none"/>
+<path d="M58 114l10-3M76 111l10 3" stroke-width="2.5"/>
+<path d="M64 136q4-3 8 0t8 0" fill="none" stroke-width="2.5"/>
+<path d="M100 100q4 7 0 10q-4-3 0-10Z" fill="#9BD3F5" stroke-width="1.5"/>
+<!-- 持ち主（自信満々） -->
+<ellipse cx="324" cy="229" rx="10" ry="5" fill="#222"/><ellipse cx="352" cy="229" rx="10" ry="5" fill="#222"/>
+<rect x="319" y="196" width="10" height="30" fill="#fff"/><rect x="347" y="196" width="10" height="30" fill="#fff"/>
+<path d="M316 176H360L362 202H342L338 190L334 202H314Z" fill="#fff"/>
+<path d="M318 182Q316 150 338 146Q360 150 358 182Z" fill="#E9A23B"/>
+<path d="M354 156L368 172L356 182" fill="none" stroke-width="9"/><path d="M354 156L368 172L356 182" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M322 156L302 142" stroke-width="9"/><path d="M322 156L302 142" stroke="#fff" stroke-width="4"/>
+<circle cx="299" cy="140" r="7" fill="#fff"/><path d="M298 133V124" stroke-width="5"/><path d="M298 133V125" stroke="#fff" stroke-width="1.5"/>
+<circle cx="338" cy="118" r="24" fill="#fff"/>
+<path d="M314 114L316 96L324 104L330 92L338 102L346 92L350 104L362 98L362 116Q338 100 314 114Z" fill="#222"/>
+<path d="M325 123q5-5 10 0M341 123q5-5 10 0" fill="none" stroke-width="2.5"/>
+<path d="M327 131Q338 146 349 131Z" fill="#fff" stroke-width="2.5"/>
+<path d="M372 104l8-4M374 114h9M372 124l8 4" stroke="#E9A23B" stroke-width="2.5"/>
+<!-- 吹き出し -->
+<path d="M58 50L74 50L68 84Z" fill="#fff" stroke-width="2.5"/>
+<rect x="14" y="12" width="112" height="40" rx="20" fill="#fff" stroke-width="2.5"/>
+<path d="M60 52H72" stroke="#fff" stroke-width="5"/>
+<path d="M318 62L334 62L332 88Z" fill="#fff" stroke-width="2.5"/>
+<rect x="248" y="8" width="146" height="56" rx="24" fill="#fff" stroke-width="2.5"/>
+<path d="M320 64H332" stroke="#fff" stroke-width="5"/>
+</g>
+<g font-family="Hiragino Maru Gothic ProN, Hiragino Sans, Meiryo, Noto Sans JP, IPAGothic, sans-serif" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="70" y="38" font-size="15">卵どこ？</text>
+<text x="321" y="31" font-size="13">ちゃんと入ってるよ。</text>
+<text x="321" y="51" font-size="13">どこかに</text>
+</g>
+</svg>

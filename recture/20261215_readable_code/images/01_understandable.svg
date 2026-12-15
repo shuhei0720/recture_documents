@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="発掘されたコード：解読に3年はかかりそう…それ、半年前の自分が書いたやつだ">
+<rect x="1.5" y="1.5" width="397" height="257" rx="18" fill="#fff" stroke="#ccc" stroke-width="2"/>
+<g stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<!-- 地面 -->
+<path d="M3 206Q100 196 200 206T397 202V240Q397 257 380 257H20Q3 257 3 240Z" fill="#F6E6C8"/>
+<ellipse cx="200" cy="222" rx="72" ry="12" fill="#E6CB98" stroke-width="2"/>
+<path d="M124 208V184M276 208V184" stroke-width="2.5"/>
+<path d="M124 186Q200 200 276 186" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M124 184L136 189L124 194Z M276 184L264 189L276 194Z" fill="#E9A23B" stroke-width="1.5"/>
+<!-- 石板 -->
+<path d="M150 216V92Q150 66 200 64Q250 66 250 92V216Z" fill="#DADADA"/>
+<path d="M140 218Q150 200 168 206Q182 198 196 208Q214 200 228 207Q244 198 260 218Z" fill="#E6CB98" stroke-width="2.5"/>
+<circle cx="172" cy="214" r="2.5" fill="#999" stroke-width="1.5"/><circle cx="236" cy="212" r="2" fill="#999" stroke-width="1.5"/>
+<path d="M238 70l-8 14 6 6-6 12M150 196l10 4-4 10" fill="none" stroke-width="2"/>
+</g>
+<g font-family="Menlo, Consolas, monospace" font-size="9.5" fill="#555" font-weight="bold">
+<text x="160" y="98">x=a?b:c&amp;&amp;!d</text>
+<text x="160" y="114">if(f(g(h(i)))</text>
+<text x="160" y="130">t2=t^q&lt;&lt;3|k</text>
+<text x="160" y="146">for(;;){j--;}</text>
+<text x="160" y="162">return !!z|0;</text>
+<text x="160" y="178">goto L42;</text>
+</g>
+<g stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<!-- 隊員A（驚く） -->
+<ellipse cx="68" cy="229" rx="10" ry="5" fill="#222"/><ellipse cx="96" cy="229" rx="10" ry="5" fill="#222"/>
+<rect x="63" y="196" width="10" height="30" fill="#fff"/><rect x="91" y="196" width="10" height="30" fill="#fff"/>
+<path d="M60 176H104L106 202H86L82 190L78 202H58Z" fill="#E9A23B"/>
+<path d="M62 182Q60 150 82 146Q104 150 102 182Z" fill="#fff"/>
+<path d="M66 156L58 184" stroke-width="9"/><path d="M66 156L58 184" stroke="#fff" stroke-width="4"/>
+<circle cx="57" cy="187" r="5" fill="#fff"/>
+<path d="M98 156L126 140" stroke-width="9"/><path d="M98 156L126 140" stroke="#fff" stroke-width="4"/>
+<path d="M130 138L139 127" stroke-width="5"/>
+<circle cx="148" cy="116" r="13" fill="#EAF6FF" fill-opacity=".85"/>
+<circle cx="129" cy="139" r="6" fill="#fff"/>
+<circle cx="82" cy="118" r="24" fill="#fff"/>
+<path d="M56 112Q58 84 82 84Q106 84 108 112Z" fill="#E9A23B"/>
+<path d="M50 112Q82 121 114 112" fill="none"/>
+<circle cx="74" cy="125" r="6" fill="#fff" stroke-width="2"/><circle cx="91" cy="125" r="6" fill="#fff" stroke-width="2"/>
+<circle cx="76.5" cy="125" r="2.2" fill="#222" stroke="none"/><circle cx="93.5" cy="125" r="2.2" fill="#222" stroke="none"/>
+<ellipse cx="84" cy="137" rx="4" ry="5" fill="#222" stroke-width="1.5"/>
+<path d="M112 98q4 7 0 10q-4-3 0-10Z" fill="#9BD3F5" stroke-width="1.5"/>
+<path d="M44 92l-6-6M46 102h-8" stroke-width="2"/>
+<!-- 隊員B（気まずい） -->
+<ellipse cx="306" cy="229" rx="10" ry="5" fill="#222"/><ellipse cx="334" cy="229" rx="10" ry="5" fill="#222"/>
+<rect x="301" y="196" width="10" height="30" fill="#fff"/><rect x="329" y="196" width="10" height="30" fill="#fff"/>
+<path d="M298 176H342L344 202H324L320 190L316 202H296Z" fill="#E9A23B"/>
+<path d="M300 182Q298 150 320 146Q342 150 340 182Z" fill="#fff"/>
+<path d="M302 158L284 176" stroke-width="9"/><path d="M302 158L284 176" stroke="#fff" stroke-width="4"/>
+<path d="M282 178L268 170" stroke-width="3.5"/><path d="M268 170L260 160L254 172Z" fill="#E9A23B" stroke-width="2"/>
+<circle cx="282" cy="178" r="5.5" fill="#fff"/>
+<circle cx="320" cy="118" r="24" fill="#fff"/>
+<path d="M338 156L352 128" stroke-width="9"/><path d="M338 156L352 128" stroke="#fff" stroke-width="4"/>
+<path d="M294 112Q296 84 320 84Q344 84 346 112Z" fill="#E9A23B"/>
+<path d="M288 112Q320 121 352 112" fill="none"/>
+<circle cx="349" cy="122" r="6" fill="#fff"/>
+<path d="M308 124q5-4 10 0M324 124q5-4 10 0" fill="none" stroke-width="2.5"/>
+<path d="M312 138q4-3 8 0t8 0" fill="none" stroke-width="2.5"/>
+<path d="M302 133l4-5M307 134l4-5M331 133l4-5M336 134l4-5" stroke="#E76F51" stroke-width="2"/>
+<path d="M362 100q4 7 0 10q-4-3 0-10ZM366 116q3 6 0 8q-3-2 0-8Z" fill="#9BD3F5" stroke-width="1.5"/>
+<!-- 吹き出し -->
+<path d="M62 50L78 50L70 82Z" fill="#fff" stroke-width="2.5"/>
+<rect x="12" y="10" width="172" height="44" rx="22" fill="#fff" stroke-width="2.5"/>
+<path d="M64 52H76" stroke="#fff" stroke-width="5"/>
+<path d="M298 62L314 62L304 86Z" fill="#fff" stroke-width="2.5"/>
+<rect x="214" y="6" width="180" height="60" rx="24" fill="#fff" stroke-width="2.5"/>
+<path d="M300 64H312" stroke="#fff" stroke-width="5"/>
+</g>
+<g font-family="Hiragino Maru Gothic ProN, Hiragino Sans, Meiryo, Noto Sans JP, IPAGothic, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="98" y="29">解読に3年は</text>
+<text x="98" y="46">かかりそうです…</text>
+<text x="304" y="31">…それ、半年前の</text>
+<text x="304" y="51">自分が書いたやつだ</text>
+</g>
+</svg>

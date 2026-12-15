@@ -12,6 +12,8 @@
 
 # 理解しやすいコードとは
 
+<p align="center"><img src="images/01_understandable.svg" width="400" alt="理解しやすいコードとは"></p>
+
 本題に入る前に先に理解しやすいコードとは何か定義しておく。
 
 理解しやすいコードとは**ほかの人が最短時間で理解できる**ように書かれたコードである。
@@ -24,6 +26,8 @@
 
 # コードの美しさ
 
+<p align="center"><img src="images/02_beauty.svg" width="400" alt="コードの美しさ"></p>
+
 コードの美しさとは、その名の通りコードの見た目の美しさである。
 
 文字が詰まっていて一行一行の長さも長すぎて折り返しているようなコードを見た時に読む気が失せた経験はないだろうか。
@@ -33,7 +37,9 @@
 
 ## 一貫性のある簡潔な改行位置を守る
 
-```悪い例
+❌ **悪い例**
+
+```python
 user1 = create_user("Taro", 20,
     "taro@example.com")  # 途中で改行している
 user2 = create_user(
@@ -45,7 +51,9 @@ user3 = create_user("Jiro",
                     "jiro@example.com")  # 開き括弧に揃えている
 ```
 
-```良い例
+✅ **良い例**
+
+```python
 user1 = create_user(
     "Taro",
     20,
@@ -65,7 +73,9 @@ user3 = create_user(
 
 ## メソッドを使用できるところは使用して、コードを整列させる
 
-```悪い例
+❌ **悪い例**
+
+```python
 number_array = [1, 2, 3, 4, 5]
 
 def add_value_for_array(array, num):
@@ -81,7 +91,9 @@ def add_value_for_array(array, num):
 print(add_value_for_array(number_array, 5))
 ```
 
-```良い例
+✅ **良い例**
+
+```python
 number_array = [1, 2, 3, 4, 5]
 
 def add_value_for_array(array, num):
@@ -97,14 +109,18 @@ print(add_value_for_array(number_array, 5))
 
 オブジェクトなどで縦の線を揃えるように意識して並べる。
 
-```悪い例
+❌ **悪い例**
+
+```python
 array = [
     [1,2,3],[4,5,6],
     [7,8,9],[10,11,12],[13,14,15]
 ]
 ```
 
-```良い例
+✅ **良い例**
+
+```python
 array = [
     [1,2,3],
     [4,5,6],
@@ -120,7 +136,9 @@ array = [
 
 ## 宣言をブロックにまとめる・コードを「段落」に分割する
 
-```悪い例
+❌ **悪い例**
+
+```python
 test_string1 = "apple"
 test_string2 = "grape"
 existing_strings = ["apple", "banana", "orange"]
@@ -135,7 +153,9 @@ check_existing_string(test_string2, existing_strings)
 
 上記は動作はするものの、改行や段落分けがされておらず、実行のためのコードが関数の上にあるなど、わかりにくい順番で置かれている。
 
-```良い例
+✅ **良い例**
+
+```python
 def check_existing_string(target_string, existing_strings):
     # リストの要素に存在する文字列かどうかを調べる
     if target_string in existing_strings:
@@ -158,13 +178,17 @@ check_existing_string(test_string2, existing_strings)
 
 # コメントすべきことを知る
 
+<p align="center"><img src="images/03_what_to_comment.svg" width="400" alt="コメントすべきことを知る"></p>
+
 ## コメントするべきでは「ない」こと
 
 - コードからすぐわかることをコメントに書かない
 - 関数の名前と引数をそのまま文章形式で書くような「コメントのためのコメント」のようなことをしない
 - わかりにくい関数名を補助するようなコメントの場合は、まず関数名を変更する
 
-```悪い例
+❌ **悪い例**
+
+```python
 # 2つの数字を足し合わせる関数
 def numfunc(num_a, num_b):
     # ここで2つの数字を足し合わせる
@@ -172,7 +196,9 @@ def numfunc(num_a, num_b):
 ```
 関数名が適当すぎるし、不要なコメントがついている。
 
-```良い例
+✅ **良い例**
+
+```python
 def add_two_numbers(num_a, num_b):
     return num_a + num_b
 ```
@@ -193,7 +219,7 @@ def add_two_numbers(num_a, num_b):
 
 他にも、定数を定めたときになぜその値にしたのか？などは書いた人にしかわからないので、考えを記載しておく。
 
-```
+```python
 # 10個が購入上限のため
 MAX_ITEMS = 10
 ```
@@ -217,6 +243,8 @@ MAX_ITEMS = 10
 
 # コメントは正確で簡潔に
 
+<p align="center"><img src="images/04_precise_comment.svg" width="400" alt="コメントは正確で簡潔に"></p>
+
 ## 代名詞を避ける
 
 「データをキャッシュに入れる、ただし、先にそのサイズをチェックする」
@@ -225,14 +253,18 @@ MAX_ITEMS = 10
 
 ## 入出力のコメントに実例を使う
 
-```悪い例
+❌ **悪い例**
+
+```python
 # "src"の先頭や末尾にある"chars"を除去する
 def strip_chars(src, chars):
     ...
 ```
 srcの末尾に複数のcharsがあったらどうなるのか？などさまざまなケースに答えるコメントになっていない。
 
-```良い例
+✅ **良い例**
+
+```python
 # 実例：strip_chars("abba/a/ba", "ab") は "/a/" を返す
 def strip_chars(src, chars):
     ...
@@ -242,14 +274,18 @@ def strip_chars(src, chars):
 
 ## 情報密度の高い言葉を使う
 
-```悪い例
+❌ **悪い例**
+
+```python
 # 所在地から余分な空白を除去する。それから「Avenue」を「Ave.」にするなどの成形を施す。
 # こうすれば、表記がわずかに違う所在地でも同じものであると判別できる。
 ```
 
 コメントが長すぎる。やっていることは正規化（比較や分析を容易にするために、データの単位やスケールを共通の基準に整えること）だ。だから下記のように書く。
 
-```良い例
+✅ **良い例**
+
+```python
 # 所在地を正規化する（例："Avenue" -> "Ave."）
 ```
 
@@ -257,18 +293,24 @@ def strip_chars(src, chars):
 
 # 巨大な式を分割する
 
+<p align="center"><img src="images/05_split_expression.svg" width="400" alt="巨大な式を分割する"></p>
+
 ## 説明変数を導入する
 
 下記のようなコードがある。文からaを取り出して表示しようとしている。
 
-```悪い例
+❌ **悪い例**
+
+```python
 text = "Hello! My name is Taro."
 print(list(text[19:])[0])  # 「a」が表示される
 ```
 
 その式でやっていることを変数名として（説明変数）代入するだけで、何をしているのかわかりやすくなる。
 
-```良い例
+✅ **良い例**
+
+```python
 text = "Hello! My name is Taro."
 pick_out_a = list(text[19:])[0]
 print(pick_out_a)
@@ -278,7 +320,9 @@ print(pick_out_a)
 
 関数内で同じ式が出てくることがある。
 
-```悪い例
+❌ **悪い例**
+
+```python
 def calculate_area_and_perimeter(length, width):
     total = length * width + 2 * (length + width) + 10 * (length * width) - (width + length)
     return total
@@ -287,7 +331,9 @@ def calculate_area_and_perimeter(length, width):
 このような場合は要約変数で関数の上部に抽出して使用する。
 行数は増えるが、コンパクトで読みやすいコードになる。
 
-```良い例
+✅ **良い例**
+
+```python
 def calculate_area_and_perimeter(length, width):
     area = length * width
     perimeter = 2 * (length + width)
@@ -299,6 +345,8 @@ def calculate_area_and_perimeter(length, width):
 
 # 一度に1つのことを
 
+<p align="center"><img src="images/06_one_thing.svg" width="400" alt="一度に1つのことを"></p>
+
 一つの関数で一つのことを処理するようにして、コードの再利用性を高めたりメンテナンスをしやすくしたりする効果がある。
 一度に1つのことをすることは関数だけでなく、例えば条件分岐のブロックのレベルでもやるべきことである。
 
@@ -306,7 +354,9 @@ def calculate_area_and_perimeter(length, width):
 
 例えば、あるスコアに対してupボタンを押したら+１されて、downボタンを押したら-１されるような実装をする。
 
-```悪い例
+❌ **悪い例**
+
+```python
 def vote_changed(old_vote, new_vote):
     score = get_score()
 
@@ -327,7 +377,9 @@ vote_changed(old_vote, new_vote)
 2.scoreを更新する
 そのため、下記のコードに改良することができる。
 
-```良い例
+✅ **良い例**
+
+```python
 # old_voteとnew_voteを数値に変換する
 def vote_value(vote):
     if vote == "Up":
@@ -351,6 +403,8 @@ def vote_changed(old_vote, new_vote):
 
 # コードに思いを込める
 
+<p align="center"><img src="images/07_intent.svg" width="400" alt="コードに思いを込める"></p>
+
 自分よりも知識が少ない人が理解できるような「簡単な言葉」で説明する必要がある。
 ポイントは下記の三点。
 
@@ -365,6 +419,8 @@ def vote_changed(old_vote, new_vote):
 問題を声に出して説明するだけで解決策が見つかることがある。
 
 # 短いコードを書く
+
+<p align="center"><img src="images/08_short_code.svg" width="400" alt="短いコードを書く"></p>
 
 コードはなるべく書かないほうが、保守の手間も少なくて済むし、コードが増えすぎたプロジェクトはその後の開発も難しくなる。
 コードをなるべく書かないようにするポイントは以下の三点。
